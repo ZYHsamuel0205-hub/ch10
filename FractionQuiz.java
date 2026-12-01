@@ -6,7 +6,9 @@ public class FractionQuiz {
         Scanner in = new Scanner(System.in);
         Random random = new Random();
         boolean playing = true;
-
+        double questionsCorrect = 0.0;
+        double totalQuestions = 0.0;
+     
         System.out.println(
             "Let the Fraction Quiz Begin. Answer should be in lowest terms. Good luck!");
 
@@ -30,13 +32,22 @@ public class FractionQuiz {
             System.out.print(f1 + " " + sign + " " + f2 + " = ");
             String entered = in.nextLine();
 if (entered.equals(answer)) {
-	 System.out.println ("Correct");
+	 System.out.println ("Correct!");
+	 questionsCorrect += 1;
+	 totalQuestions += 1;
 	} else {
 	 System.out.println ("Wrong, the answer is " + answer);
+	 totalQuestions += 1;
 		}
 
             if (entered.equals("quit"))
                 playing = false;
         }
+        
+        if (!playing) {
+		int finalPercent = (int)((questionsCorrect/totalQuestions)*100);
+                System.out.println ("Congrats, you answered " + (int)(questionsCorrect) + "/" + (int)(totalQuestions) + " correctly, with a final score of " + finalPercent + "% :D");
+			}
+        
     }
 }
