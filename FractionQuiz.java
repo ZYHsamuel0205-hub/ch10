@@ -39,7 +39,7 @@ Fraction correctAnswer = new Fraction(answer);
 Fraction studentAnswer = new Fraction(entered); //comparing fraction rather than string
 }
 
-if (entered.equals(answer)) {
+if (studentAnswer.equals(correctAnswer)) {
 	 System.out.println ("Correct!");
 	 questionsCorrect += 1;
 	 totalQuestions += 1;

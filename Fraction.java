@@ -1,7 +1,12 @@
 //static calls from class!!!!!!!
 //  void = method that performs an action, does not return any value
 //object needs toString() to be converted & printed 
-
+//this. = instance variable 
+//private = helper method
+// toString !!!!!! built in..?
+//static = called from class
+//C1 toString
+//accessor, contructor(PUBLIC), mutator
 import java.util.Random;
 
 public class Fraction {
@@ -34,7 +39,7 @@ public class Fraction {
         setDenom(f.denominator);
     }
 
-    // behaviour methods (accessor, mutator, helper)
+    // behaviour methods (accessor, mutator -void, helper)
     public int getNum() { // accessor method, aka getters
         return numerator;
     }
