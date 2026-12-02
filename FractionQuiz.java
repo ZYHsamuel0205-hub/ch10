@@ -31,6 +31,14 @@ public class FractionQuiz {
             
             System.out.print(f1 + " " + sign + " " + f2 + " = ");
             String entered = in.nextLine();
+            
+if (entered.equals("quit")) {
+	    playing = false;
+} else {
+Fraction correctAnswer = new Fraction(answer);
+Fraction studentAnswer = new Fraction(entered); //comparing fraction rather than string
+}
+
 if (entered.equals(answer)) {
 	 System.out.println ("Correct!");
 	 questionsCorrect += 1;
@@ -39,10 +47,8 @@ if (entered.equals(answer)) {
 	 System.out.println ("Wrong, the answer is " + answer);
 	 totalQuestions += 1;
 		}
+    }
 
-            if (entered.equals("quit"))
-                playing = false;
-        }
         
         if (!playing) {
 		int finalPercent = (int)((questionsCorrect/totalQuestions)*100);
