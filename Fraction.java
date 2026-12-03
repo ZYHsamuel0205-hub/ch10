@@ -137,4 +137,12 @@ public class Fraction {
         }
         return a;
     }
+    
+    public boolean equals(Fraction f) {
+        if (getNum() == f.numerator && getDenom() == f.denominator) {
+        return true;
+    } else {
+        return false;
+    }
+  }
 }
